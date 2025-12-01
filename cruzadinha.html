@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body onload="gerarCruzadinha()">
+
+
+    <div class="titulo">Cruzadinha Arquitetura Computacional</div>
+    <div class="div_pai">
+
+    <div id="div_cruzadinha"></div>
+
+    <div class="dicas">
+
+    
+
+    <div class="dicas-esquerda">
+
+    <div class="dica">
+      <label> <span>1</span> - celebro do computador, que realiza tarefas essencias para o funcionamento.</label>
+    </div>
+    <div class="dica">
+      <label> <span>2</span> - Circuito que executa operações lógicas e aritméticas.</label>
+    </div>
+    <div class="dica">
+      <label> <span>3</span> - Memória mais rápida, porém com o menor poder de armazenamento.</label>
+    </div>
+    <div class="dica">
+      <label><span>4</span> - Memória volátil, que armazenar temporariamente dados e instruções necessários para o processador.</label>
+    </div>
+    <div class="dica">
+      <label><span>5</span> - Memória não volátil, que contém informações essenciais para o funcionamento do sistema.</label>
+    </div>
+    <div class="dica">
+      <label><span>6</span> - Memória não volátil, que pode ser apagada e decodificada apenas com luz ultravioleta</label>
+    </div>
+    <div class="dica">
+      <label><span>7</span> - Memória não volátil e secundária, que armazena dados de forma permanente</label>
+    </div>
+
+    </div>
+
+    <div class="dicas-direita">
+    <div class="dica">
+      <label><span>8</span> - Memória não volátil, que armazena os dados mesmo sem energia. É usada em pendrives, smartfones etc.</label>
+    </div>
+    <div class="dica">
+      <label><span>9</span> - Hardware responsável por permitir que componentes de hardware acessem a memória sem passar pela CPU.</label>
+    </div>
+    <div class="dica">
+      <label> <span>10</span> - Pino de controle responsável por travar ou liberar a entrada de algum sircuito lógico.</label>
+    </div>
+    <div class="dica">
+      <label> <span>11</span> - Barramento de endereços.</label>
+    </div>
+    <div class="dica">
+      <label> <span>12</span> - Barramento de dados.</label>
+    </div>
+    <div class="dica">
+      <label> <span>13</span> - Produzido pela Intel desde 2009, possui ótimo cu sto-befefício, mas menor desempenho</label>
+    </div>
+    <div class="dica">
+      <label> <span>14</span> - Produzido pela Intel desde 2008, tem maior velocidade de processamento com hyper-treading.</label>
+    </div>
+    <div class="dica">
+      <label> <span>15</span> - Processador que realiza multiplas tarefas de forma simultanea e possui quatro núcleos.</label>
+    </div>
+    <div class="dica">
+      <label> <span>16</span> - Processador que realiza multiplas tarefas de forma simultanea e possui dois núcleos.</label>
+    </div>
+
+  </div>
+  </div>
+  </div>
+  
+
+</body>
+</html>
+<script>
+  var cruzadinhaPreenchida = [
+    [' ','R','O','M',' ','T','H','R','E','A','D','S',' ',' '],
+    [' ','A',' ','E',' ',' ',' ',' ','P',' ','M',' ',' ',' '],
+    [' ','M',' ','M',' ','I','5',' ','R',' ','A',' ',' ',' '],
+    [' ',' ',' ','O',' ',' ',' ',' ','O','D',' ',' ',' ',' '],
+    ['C',' ',' ','R',' ',' ',' ',' ','M','A',' ',' ',' ','Q'],
+    ['A',' ',' ','I',' ',' ',' ',' ',' ','T','C',' ',' ','U'],
+    ['C',' ',' ','A',' ',' ',' ',' ',' ','A','P',' ',' ','A'],
+    ['H',' ','A','D','D','R','E','S','S','B','U','S',' ','D'],
+    ['E',' ',' ','E',' ',' ',' ',' ',' ','U',' ',' ',' ','C'],
+    [' ',' ',' ','M',' ',' ','I','7',' ','S',' ',' ',' ','O'],
+    [' ','U',' ','A',' ',' ',' ',' ',' ',' ',' ',' ',' ','R'],
+    ['F','L','A','S','H',' ','D','U','A','L','C','O','R','E'],
+    [' ','A',' ','S',' ',' ',' ',' ',' ',' ','S',' ',' ',' '],
+    [' ',' ',' ','A',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+  ];
+  var cruzadinhaVazia = [
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+    [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '],
+  ]
+
+function gerarCruzadinha() {
+div_cruzadinha.innerHTML = " "
+var mensagem = "";
+
+  for(var i = 0; i < cruzadinhaPreenchida.length; i++){
+    mensagem += `<div class="linha">`
+
+        for(var j = 0; j < cruzadinhaPreenchida[i].length; j++){
+            if(cruzadinhaPreenchida[i][j] != " "){
+                var letra = cruzadinhaPreenchida[i][j]
+                mensagem += `<input maxlength="1" id="input${i}${j}" onkeyup="addLetra(this.value, ${i}, ${j}, this)">`
+            }else{
+                mensagem += `<div id="${i}-${j}" class="quadrado"></div>`
+            }
+        }
+        mensagem += `</div>`
+    }
+    div_cruzadinha.innerHTML = mensagem;
+}
+
+  
+
+
+  function addLetra(letra, x, y, input) {
+   
+    input.value = letra.toUpperCase()
+    letra = input.value
+    var letraCerta = buscarLetra(x, y)
+
+  
+   
+    if(letra.length == 0){
+        input.classList.remove("errado")
+        input.classList.remove("certo")
+    }
+    else{
+        if(letra == letraCerta){
+        input.classList.remove("errado")
+        input.classList.add("certo")
+        cruzadinhaVazia[x][y] = letra
+       
+    }else{
+        input.classList.remove("certo")
+        input.classList.add("errado")
+        cruzadinhaVazia[x][y] = letra
+    }
+    }
+    validarCruzadinha()  
+}
+  function buscarLetra(x,y) {
+    return cruzadinhaPreenchida[x][y]
+  }
+
+
+function contarLetras() {
+    var total = 0;
+    for (var i = 0; i < cruzadinhaPreenchida.length; i++) {
+        for (var j = 0; j < cruzadinhaPreenchida[i].length; j++) {
+            if (cruzadinhaPreenchida[i][j] != " ") {
+                total++;
+            }
+        }
+    }
+    return total;
+}
+
+
+function validarCruzadinha() {
+    var contagem = 0
+    for(var i = 0; i < cruzadinhaPreenchida.length; i++){
+        for(var j = 0; j < cruzadinhaPreenchida[i].length; j++){
+            if((cruzadinhaPreenchida[i][j] == cruzadinhaVazia[i][j]) && (cruzadinhaPreenchida[i][j] != " ")){
+                contagem++
+            }
+        }
+    
+            if(contagem == contarLetras()){
+                alert(`parabéns!!!!! VOCÊ É MUITO BOM EM ARQ. COMP.!!!!`)
+            }
+    }
+}
+</script>

@@ -1,0 +1,115 @@
+body {
+    font-family: sans-serif;
+    background-color: black;
+}
+.titulo {
+    font-size: 35px;
+    color: #e17ad9;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.div_pai {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+input {
+    all: unset;
+    border: 1px solid #e17ad9;
+    padding: 0px;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    color: #fff;
+    margin: 1px;
+    border-radius: 5px;
+}
+
+.linha {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.quadrado {
+    border: 1px solid transparent;
+    background-color: #eb8acf;
+    border-radius: 5px;
+    margin: 1px;
+    padding: 0px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(360deg);
+
+}
+
+.certo {
+    background-color: #a5eebc;
+}
+
+.errado {
+    background-color: #f28b89;
+}
+
+#div_cruzadinha {
+    height: 750px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dicas {
+    width: 750px;
+    display: flex;
+    flex-direction: row;
+    height: 0px;
+    gap: 20px;
+    padding: 20px;
+    color: #fff
+}
+
+.dicas-esquerda {
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    gap: 20px;
+    padding: 30px;
+    margin-right: 30px;
+}
+
+.dicas-direita {
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    gap: 20px;
+    /* overflow-y: auto;*/
+    padding: 60px;
+}
+
+.dica {
+    width: 500px;
+}
+
+.dica label {
+    font-size: 20px;
+}
+
+.dica span {
+    font-size: 20px;
+    color: #e17ad9;
+}
+
+
